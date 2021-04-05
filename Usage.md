@@ -30,7 +30,7 @@ cp stalkerhek.example.yml stalkerhek.yml
 vim stalkerhek.yml
 ```
 
-**Note**: For `proxy:rewrite` configuration option documentation, see TODO.
+**Note**: For `proxy:rewrite` configuration option documentation, see [Services](https://github.com/erkexzcx/stalkerhek/wiki/Services#proxy-service).
 
 # Build application
 
