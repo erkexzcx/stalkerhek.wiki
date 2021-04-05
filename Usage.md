@@ -1,4 +1,4 @@
-# Extract Stalker portal connection details from STB box.
+# 1. Extract Stalker portal connection details from STB box.
 
 To extract all the authentication details, use wireshark to capture HTTP requests and analyse them by hand. I used **capture** filter `port 80 and tcp[((tcp[12:1] & 0xf0) >> 2):4] = 0x47455420` and **display** filter `http.request.method == GET`. You will likely want to use MITM attack using [arpspoof](https://www.irongeek.com/i.php?page=security/arpspoof). You will also need to restart TV box when capturing requests to see your TV box logging into stalker portal with stored authentication details. If you are smart/lucky enough, you can use port mirroring on your router and wireshark on the mirrored-to port. Anyway, you must capture the traffic in any way you can.
 
@@ -21,7 +21,7 @@ Regarding URL address/location: If your tv box connets to `http://domain.example
 
 All this info will be visible in the URLs or request headers (everything should exist in wireshark capture).
 
-# Configuration
+# 2. Configuration
 
 Create configuration file as per below commands:
 
@@ -32,7 +32,7 @@ vim stalkerhek.yml
 
 **Note**: For `proxy:rewrite` configuration option documentation, see [Services](https://github.com/erkexzcx/stalkerhek/wiki/Services#proxy-service).
 
-# Build application
+# 3. Build application
 
 First, you have to download & install Golang from [here](https://golang.org/doc/install). DO NOT install Golang from the official repositories because they contain outdated version which is not working with this project.
 
@@ -55,7 +55,7 @@ go run ./cmd/stalkerhek/main.go -help
 go run ./cmd/stalkerhek/main.go -config stalkerhek.yml
 ```
 
-# Using application
+# 4. Using application
 
 ## HLS service
 
@@ -88,7 +88,7 @@ Note that this service is **not appending**, but **replacing** values on-the-fly
 
 **Instructions for other apps**: Same as Kodi, except Stalker URL is slightly different - `http://ipaddr>:8888/stalker_portal/c`. Add any fake username/password, any numbers/letters in device IDs, serial numbers etc. Restart and :tada:.
 
-# Installation guidelines
+# 5. Installation guidelines
 
 1. Copy/paste file `stalkerhek.service` to `/etc/systemd/system/stalkerhek.service`.
 2. Edit `/etc/systemd/system/stalkerhek.service` file and replace `myuser` with your non-root user. Also change paths if necessary.
