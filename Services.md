@@ -27,6 +27,11 @@ You are not limited to a single STB box anymore:
 [STB MAC:C] <-->
 ```
 
-This service does not rewrite links to IPTV streams/media content, but only proxies the communication between STB box and Stalker portal. STB box will directly access IPTV streams/media, exposing its source IP.
+This service does not proxy IPTV streams, TV shows or VOD - such contents will be directly accessed by STB box, exposing its source IP.
 
-Some Stalker portals will not allow accessing IPTV streams/media contents from source IPs that are different from this application's source IP. As a workaround, one can setup VPN and manually route all the traffic through the same source IP. Alternatively, use `rewrite` option in configuration file, which works fine with apps like [OTT Navigator IPTV](https://play.google.com/store/apps/details?id=studio.scillarium.ottnavigator) but completely breaks functionality of actual STB boxes that loads Stalker portal in "website" mode.
+However, some Stalker portals will not allow accessing IPTV streams/media contents from source IPs that are different from this application's source IP. As a workaround, one can setup VPN and manually route all the traffic through the same source IP. As an alternative to VPN, `rewrite` configuration option has been introduced to address this issue and redirect IPTV streams traffic to Stalkerhek HLS service, which works fine with apps like [OTT Navigator IPTV](https://play.google.com/store/apps/details?id=studio.scillarium.ottnavigator) but completely breaks functionality of actual STB boxes that load Stalker portal in "website" mode. Here is the status of the `rewrite` configuration option:
+* **IPTV streams** will be redirected to HLS service, **works**.
+* **TV archive** won't be redirected, does **not work**.
+* **VOD** won't be redirected, does **not work**.
+
+If I did not miss anything, everything else should be part of communication with Stalker portal, which is being proxied perfectly fine by Proxy service.
