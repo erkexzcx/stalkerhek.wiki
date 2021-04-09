@@ -30,9 +30,9 @@ You are not limited to a single STB box anymore:
 This service does not proxy IPTV streams, TV shows or VOD - such contents will be directly accessed by STB box, exposing its source IP.
 
 However, some Stalker portals will not allow accessing IPTV streams/media contents from source IPs that are different from this application's source IP. As a workaround, one can do one of below workarounds:
-* Setup VPN server on the same host where Stalkerhek is hosted (either on router or TV box).
-* Setup Squid proxy server on the same host where Stalkerhek is hosted.
-* Lastly one can use below mentioned `rewrite` option.
+* Setup VPN server on the same host where Stalkerhek is hosted, then connect to it in TV box or in router.
+* Setup HTTP proxy server on the same host where Stalkerhek is hosted, then redirect traffic to it in TV box settings or in router.
+* Use below mentioned `rewrite` option.
 
 As an alternative to VPN or HTTP proxy, a `rewrite` configuration option has been introduced to address this issue and redirect IPTV streams traffic to Stalkerhek HLS service, which works fine with apps like [OTT Navigator IPTV](https://play.google.com/store/apps/details?id=studio.scillarium.ottnavigator) but completely breaks functionality of actual STB boxes that load Stalker portal in "website" mode. Here is the status of the `rewrite` configuration option:
 * **IPTV streams** will be redirected to HLS service, **works**.
