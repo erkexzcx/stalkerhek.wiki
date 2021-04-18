@@ -1,3 +1,32 @@
+# Stalkerhek is not working/authenticating/starting with my Stalker portal
+
+This is probably the most common issue I've received to my mailbox. I've tested Stalkerhek against like 5 different Stalker portals and everything worked just perfectly fine.
+
+## Issue #1 - unable to properly edit configuration file :raised_hands:
+
+I've seen the case where user typed this:
+```YAML
+username: something#delete this line if no credentials
+```
+
+Instead of this
+
+```YAML
+username: something #delete this line if no credentials
+```
+
+## Issue #2 - unable to analyse Wireshark dump :eyes: 
+
+Please once again read carefully this part: https://github.com/erkexzcx/stalkerhek/wiki/Usage#1-extract-stalker-portal-connection-details-from-stb-box once again
+
+It clearly says what (display) filters to use to filter out required requests. For example, if you can find the HTTP request containing `action=do_auth` in the URL, then I am 99.9% sure there are credentials used, which means you **need** credentials.
+
+Another example - you you can find something like `...&sn=&...` which means `serial_number` would look like `serial_number: ` in configuration file - empty.
+
+Also I've had the case when my ARP spoofing attack did not work properly and some HTTP requests were not captured. Please try again in such case, or pick more reliable method, like putting device in the middle on the traffic (convert it to switch/router), or use port mirroring on your switch/router.
+
+Lastly - do not forget that you need capture the process when your TV box connects to Stalker portal. In other words, full power cycle might be required during Wireshark dump.
+
 # Limitations
 
 ## IPTV stream doesn't work if 2 or more devices watches the same stream at the same time.
