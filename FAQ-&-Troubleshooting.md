@@ -1,4 +1,4 @@
-# Stalkerhek is not working/authenticating/starting with my Stalker portal
+# Stalkerhek is not working with my Stalker portal
 
 This is probably the most common issue I've received to my mailbox. I've tested Stalkerhek against like 5 different Stalker portals and everything worked just perfectly fine.
 
@@ -26,6 +26,10 @@ Another example - you you can find something like `...&sn=&...` which means `ser
 Also I've had the case when my ARP spoofing attack did not work properly and some HTTP requests were not captured. Please try again in such case, or pick more reliable method, like putting device in the middle on the traffic (convert it to switch/router), or use port mirroring on your switch/router.
 
 Lastly - do not forget that you need capture the process when your TV box connects to Stalker portal. In other words, full power cycle might be required during Wireshark dump.
+
+## Issue #3 - your ISP/server sucks :signal_strength: 
+
+I've seen the case where user sent me his configuration file saying it doesn't work. I tried and it worked for me. Turns out - it was user's network (or server) that did not work with that provider. :man_shrugging: 
 
 # Limitations
 
