@@ -1,6 +1,6 @@
 # Limitations
 
-## IPTV stream doesn't work if 2 or more devices watches the same channel at the same time.
+## IPTV stream doesn't work if 2 or more devices watches the same stream at the same time.
 
 This is re-streaming protection implemented by your IPTV provider. In order to fix it, I would need to a caching/restreaming mechanism (1 ingoing stream, multiple outgoing streams), but I have no plans to do it in the near future.
 
