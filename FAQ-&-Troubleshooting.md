@@ -27,7 +27,7 @@ Also I've had the case when my ARP spoofing attack did not work properly and som
 
 Lastly - do not forget that you need capture the process when your TV box connects to Stalker portal. In other words, full power cycle might be required during Wireshark dump.
 
-## Issue #3 - your ISP/server sucks :signal_strength: 
+## Issue #3 - used ISP/server's internet sucks :signal_strength: 
 
 I've seen the case where user sent me his configuration file saying it doesn't work. I tried and it worked for me. Turns out - it was user's network (or server) that did not work with that provider. :man_shrugging: 
 
