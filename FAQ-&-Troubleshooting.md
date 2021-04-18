@@ -1,4 +1,4 @@
-# Stalkerhek is not working with my Stalker portal
+# Stalkerhek not working with Stalker portal
 
 This is probably the most common issue I've received to my mailbox. I've tested Stalkerhek against like 5 different Stalker portals and everything worked just perfectly fine.
 
