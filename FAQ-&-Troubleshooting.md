@@ -2,7 +2,7 @@
 
 This is probably the most common issue I've received to my mailbox. I've tested Stalkerhek against like 5 different Stalker portals and everything worked just perfectly fine.
 
-## Issue #1 - unable to properly edit configuration file :raised_hands:
+## Issue #1 - unable to edit configuration file :raised_hands:
 
 I've seen the case where user typed this:
 ```YAML
