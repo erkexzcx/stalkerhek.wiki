@@ -23,7 +23,7 @@ It clearly says what (display) filters to use to filter out required requests. F
 
 Another example - you you can find something like `...&sn=&...` which means `serial_number` would look like `serial_number: ` in configuration file - empty.
 
-Also I've had the case when my ARP spoofing attack did not work properly and some HTTP requests were not captured. Please try again in such case, or pick more reliable method, like putting device in the middle on the traffic (convert it to switch/router), or use port mirroring on your switch/router.
+Also I've had the case when my ARP spoofing attack did not work properly and some HTTP requests were not captured. Please try again in such case, or pick more reliable method, like putting your laptop into the middle of the traffic (like converting it to switch/router), or use port mirroring on your switch/router.
 
 Lastly - do not forget that you need capture the process when your TV box connects to Stalker portal. In other words, full power cycle might be required during Wireshark dump.
 
